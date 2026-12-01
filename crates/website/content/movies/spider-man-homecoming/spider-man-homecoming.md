@@ -1,5 +1,8 @@
 ---
 title: "Spider-Man: Homecoming"
-status: "planned"
+rating: "okay"
+finishedDate: 2021-12-14
 tmdb: "315635"
 ---
+
+

@@ -1,5 +1,8 @@
 ---
 title: "Microsoft Solitaire"
-status: "planned"
+rating: "okay"
+finishedDate: N/A
 igdb: "8177"
 ---
+
+

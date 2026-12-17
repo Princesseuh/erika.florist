@@ -41,6 +41,7 @@ fn main() -> Result<BuildOutput, Box<dyn std::error::Error>> {
             assets: AssetsOptions {
                 tailwind_binary_path: "node_modules/.bin/tailwindcss".into(),
                 hashing_strategy: AssetHashingStrategy::Precise,
+                hash_length: 12,
                 ..Default::default()
             },
             sitemap: SitemapOptions {

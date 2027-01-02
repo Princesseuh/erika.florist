@@ -31,6 +31,12 @@ fn catalogue_sidebar(prefix: &str, mobile: bool) -> maud::Markup {
     })
 }
 
+fn random_entry_button() -> maud::Markup {
+    html!(
+        button type="button" data-catalogue-random class="button-style-bg-accent block w-full mt-2 hover:cursor-pointer" title="Open a random entry matching the filters" { "Random" }
+    )
+}
+
 fn catalogue_mobile_filters() -> maud::Markup {
     html!(
         div class="flex gap-x-2 mb-4" {
@@ -38,6 +44,7 @@ fn catalogue_mobile_filters() -> maud::Markup {
             a."button-style-bg-accent block w-full text-center" href="/catalogue/stats/" { "Stats" }
         }
         (catalogue_sidebar("mobile-catalogue", true))
+        (random_entry_button())
     )
 }
 
@@ -72,6 +79,7 @@ impl Route for Catalogue {
                             }
                             div class="sticky top-4" {
                                 (catalogue_sidebar("catalogue", false))
+                                (random_entry_button())
                         }
                     }
                         div.flex-1 {

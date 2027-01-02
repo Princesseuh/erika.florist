@@ -451,6 +451,17 @@ function openEntryFromParam() {
 	}
 }
 
+function openRandomEntry() {
+	const item = allItems[Math.floor(Math.random() * allItems.length)];
+	if (item !== undefined) {
+		openReviewModal(item);
+	}
+}
+
+for (const button of document.querySelectorAll("[data-catalogue-random]")) {
+	button.addEventListener("click", openRandomEntry);
+}
+
 function applySearchFilter(items: CatalogueRecord[], search: string): CatalogueRecord[] {
 	if (search === "") {
 		return items;
